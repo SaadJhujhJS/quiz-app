@@ -1,2 +1,2 @@
 # Quiz App
-This is my first Javascript Project of Quiz Taking App.
+This is mini Javascript Project of Quiz Taking App.
